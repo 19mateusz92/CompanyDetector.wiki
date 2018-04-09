@@ -4,7 +4,7 @@
 2. Podajemy zakres dat w obrębie których chcemy dokonać analizy (domyślnie ostatnie półrocze)
 3. Podajemy portale społecznościowe które chcemy obsługiwać
 4. System przeszukuje portale łącząc się poprzez API, pobiera informacje na podstawie wprowadzonych parametrów (pobiera tylko te wpisy które posiadają wzmiance o podanej firmie)
-5. Dokonywana jest analiza językowa na podstawie której można określić, czy komentarz na temat danej firmy jest pozytywny, czy nie
+5. Dokonywana jest analiza językowa na podstawie której można określić, czy komentarz na temat danej firmy jest pozytywny, czy nie (w przypadku Facebooka można dodać sprawdzanie liczby likeów)
 6. Tworzony jest wykres trendu, gdzie widoczna będzie popularność firmy w czasie
 
 ## Scenariusz rozszerzony I
