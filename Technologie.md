@@ -1,0 +1,3 @@
+Proponowane technologie, narzędzia, podejścia:
+
+* 
