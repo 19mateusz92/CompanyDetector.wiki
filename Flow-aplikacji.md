@@ -1,0 +1,1 @@
+Aplikacja w podstawowym scenariuszu (najprostrzym, możliwym do napisania podczas hackatonu) miałaby działać wg. schematu:
